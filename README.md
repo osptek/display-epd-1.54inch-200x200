@@ -53,7 +53,11 @@
       <br>
       <sub>JD79660CA · SPI · 触摸 — · <a href="./versions/EPD0154A281A0/">完整资料 →</a></sub>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <b>EPD0154A281A0-P9</b>
+      <br>
+      <sub>— · SPI · 触摸 — · <a href="./versions/EPD0154A281A0-P9/">完整资料 →</a></sub>
+    </td>
   </tr>
 </table>
 
@@ -62,6 +66,7 @@
 | 版本 | 驱动 IC | 触摸驱动 | 接口 | |
 | :--- | :--- | :--- | :--- | :--- |
 | EPD0154A281A0 | JD79660CA | — | SPI | [完整资料](./versions/EPD0154A281A0/) |
+| EPD0154A281A0-P9 | — | — | SPI | [完整资料](./versions/EPD0154A281A0-P9/) |
 
 </sub>
 

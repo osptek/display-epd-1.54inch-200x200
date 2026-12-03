@@ -53,7 +53,11 @@ Repo id: `display-epd-1.54inch-200x200`
       <br>
       <sub>JD79660CA · SPI · Touch — · <a href="./versions/EPD0154A281A0/">Full docs →</a></sub>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <b>EPD0154A281A0-P9</b>
+      <br>
+      <sub>— · SPI · Touch — · <a href="./versions/EPD0154A281A0-P9/">Full docs →</a></sub>
+    </td>
   </tr>
 </table>
 
@@ -62,6 +66,7 @@ Repo id: `display-epd-1.54inch-200x200`
 | Version | Driver IC | Touch IC | Interface | |
 | :--- | :--- | :--- | :--- | :--- |
 | EPD0154A281A0 | JD79660CA | — | SPI | [Full docs](./versions/EPD0154A281A0/) |
+| EPD0154A281A0-P9 | — | — | SPI | [Full docs](./versions/EPD0154A281A0-P9/) |
 
 </sub>
 
