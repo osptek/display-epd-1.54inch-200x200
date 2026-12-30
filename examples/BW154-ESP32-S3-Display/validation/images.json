@@ -1,0 +1,42 @@
+{
+  "target": "esp32s3",
+  "flash": {
+    "flash_mode": "dio",
+    "flash_size": "16MB",
+    "flash_freq": "40m"
+  },
+  "gpio": {
+    "eink_busy": 47,
+    "eink_rst": 38,
+    "eink_dc": 39,
+    "eink_cs": 40,
+    "eink_clk": 41,
+    "eink_sda": 42,
+    "screen_change_switch": 11,
+    "boot_key": 0
+  },
+  "change_bw_level": 0,
+  "panel": "JD79660CA BW 200x200",
+  "app_elf_sha256": "651146a21710006ceca08d4023b08240cd0d629010ef3db2aa1df1dd85837af7",
+  "images": {
+    "0x0": {
+      "file": "bootloader.bin",
+      "bytes": 20048,
+      "sha256": "17ea04905f3c275da2ff1deb59062775dc045d1de16cbf988e55c5bc6155246a"
+    },
+    "0x8000": {
+      "file": "partition-table.bin",
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    },
+    "0x10000": {
+      "file": "bw154_s3_display.bin",
+      "bytes": 177104,
+      "sha256": "48a8d82c42fdaab153a565c67afc255aac736aabb6ca047b78e056be0865ea80"
+    }
+  },
+  "full_file": "bw154_s3_full_0x0.bin",
+  "full_sha256": "7def2ceba60e56a17fa0232ef025ddae221f79a20f57a297eb8d25e3a8c62592",
+  "host_tests": "PASS",
+  "physical_verification": false
+}
